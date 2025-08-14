@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**hackerslord561/hackerslord561** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year BSc. Mathematics student and a passionate Fullstack Developer and Graphic Designer. My stack includes Python, Next.js, JavaScript, Java, PostgreSQL, React, React Native, and TypeScript. I'm also enthusiastic about UI/UX design, ethical hacking, and cybersecurity analysis.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I Do:**
+- Fullstack Development (Frontend & Backend)
+- Graphic Design & UI/UX
+- Cybersecurity: Ethical Hacking, Cyber Analysis, Penetration Testing
+- Blogging, Editing, and Photography
+- Forex Trading
+
+---
+
+**Community & Roles:**
+- Blogger | Fullstack Dev | Ethical Hacker | Graphic Designer | Photographer | BSc Mathematics | Editor  
+- UI/UX Designer | Cyber Analyst | Pen Tester | Forex Trader  
+- Deputy EIC [@RepuKNUST](https://twitter.com/RepuKNUST)  
+- Affiliated with [@Krypton__media](https://twitter.com/Krypton__media)  
+- Katakyie💛 Culer📷
+
+---
+
+**Find me online:**  
+- [X (Twitter)](https://www.x.com/hackerslord_24)
+- [Instagram](https://www.instagram.com/hackerslord_19)  
+- 🌐 [My Personal site](http://www.berrypulsemediainc.com)
+
+---
+
+Let's connect, collaborate, and build something amazing!
