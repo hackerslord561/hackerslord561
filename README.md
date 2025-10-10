@@ -15,7 +15,7 @@ I'm a third-year BSc. Mathematics student and a passionate Fullstack Developer a
 
 **Community & Roles:**
 - Blogger | Fullstack Dev | Ethical Hacker | Graphic Designer | Photographer | BSc Mathematics | Editor  
-- UI/UX Designer | Cyber Analyst | Pen Tester | Forex Trader  
+- UI/UX Designer | Cyber Analyst | Pen Tester | Forex Trader | Cinematography  
 - Deputy EIC [@RepuKNUST](https://twitter.com/RepuKNUST)  
 - Affiliated with [@Krypton__media](https://twitter.com/Krypton__media)  
 - Katakyie💛 Culer📷
