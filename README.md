@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm a second-year BSc. Mathematics student and a passionate Fullstack Developer and Graphic Designer. My stack includes Python, Next.js, JavaScript, Java, PostgreSQL, React, React Native, and TypeScript. I'm also enthusiastic about UI/UX design, ethical hacking, and cybersecurity analysis.
+I'm a third-year BSc. Mathematics student and a passionate Fullstack Developer and Graphic Designer. My stack includes Python, Next.js, JavaScript, Java, PostgreSQL, React, React Native, and TypeScript. I'm also enthusiastic about UI/UX design, ethical hacking, and cybersecurity analysis.
 
 ---
 
@@ -19,13 +19,14 @@ I'm a second-year BSc. Mathematics student and a passionate Fullstack Developer 
 - Deputy EIC [@RepuKNUST](https://twitter.com/RepuKNUST)  
 - Affiliated with [@Krypton__media](https://twitter.com/Krypton__media)  
 - Katakyie💛 Culer📷
+- Technical Head for Berry Pulse Media Inc
 
 ---
 
 **Find me online:**  
 - [X (Twitter)](https://www.x.com/hackerslord_24)
 - [Instagram](https://www.instagram.com/hackerslord_19)  
-- 🌐 [My Personal site](http://www.berrypulsemediainc.com)
+- 🌐 [My Personal site](https://www.berrypulsemediainc.com)
 
 ---
 
