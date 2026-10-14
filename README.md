@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm a third-year BSc. Mathematics student and a passionate Fullstack Developer and Graphic Designer. My stack includes Python, Next.js, JavaScript, Java, PostgreSQL, React, React Native, and TypeScript. I'm also enthusiastic about UI/UX design, ethical hacking, and cybersecurity analysis.
+I'm a fourth-year BSc. Mathematics student and a passionate Fullstack Developer and Graphic Designer. My stack includes Python, Next.js, JavaScript, Java, PostgreSQL, React, React Native, and TypeScript. I'm also enthusiastic about UI/UX design, ethical hacking, and cybersecurity analysis.
 
 ---
 
@@ -26,7 +26,7 @@ I'm a third-year BSc. Mathematics student and a passionate Fullstack Developer a
 **Find me online:**  
 - [X (Twitter)](https://www.x.com/hackerslord_24)
 - [Instagram](https://www.instagram.com/hackerslord_19)  
-- 🌐 [My Personal site](https://www.berrypulsemediainc.com)
+- 🌐 [My Personal site](https://www.hackerslord-portfolio.vercel.app)
 
 ---
 
